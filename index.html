@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Learn Flexbox</title>
+    <title>Formular mit Validierung</title>
     <link rel="stylesheet" href="style.css" />
   </head>
 
@@ -15,10 +15,14 @@
         <div class="login-box">
           <h2>Login</h2>
 
-          <form>
-            <input type="text" placeholder="Vorname eingeben" />
-            <input type="text" placeholder="Nachname eingeben" />
-            <button type="submit">Absenden</button>
+          <form id="nameForm">
+            <input type="text" id="firstName" placeholder="Vorname eingeben" />
+
+            <input type="text" id="lastName" placeholder="Nachname eingeben" />
+
+            <div id="errorMessage"></div>
+
+            <button type="submit" id="submitButton">Absenden</button>
           </form>
         </div>
 
@@ -35,5 +39,7 @@
     </div>
 
     <div class="footer">footer</div>
+
+    <script src="script.js"></script>
   </body>
 </html>
